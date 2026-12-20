@@ -45,10 +45,27 @@ ul{
     background-color: #1b1933;
 }
 
+.form-field input{
+    display: none;
+}
+
+
+/* main:has(#profile:checked) .profile,
+main:has(#notification:checked) .notification,
+main:has(#security:checked) .security,
+main:has(#preferences:checked) .preferences,
+main:has(#connected:checked) .connected
+{
+  display: flex;
+} */
 
 @media (min-width: 768px) {
     .bottom-md-70{
         bottom: 70%;
+    }
+    .pic{
+        max-width: 400px;
+        object-fit: cover;
     }
 }
 @media (min-width: 1280px) {
